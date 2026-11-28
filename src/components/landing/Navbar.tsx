@@ -9,13 +9,14 @@ import { cities } from "@/data/cities";
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
   const [servicesOpen, setServicesOpen] = useState(false);
+  const [industriesOpen, setIndustriesOpen] = useState(false);
   const [specialtiesOpen, setSpecialtiesOpen] = useState(false);
   const [citiesOpen, setCitiesOpen] = useState(false);
-  
+
   const topCities = cities.filter(c => c.tier === 1).slice(0, 8);
 
   const services = [
-    { label: "Medical Influencer Marketing", href: "/services/influencer-marketing", featured: true },
+    { label: "Personal Branding & Health Education", href: "/services/influencer-marketing", featured: true },
     { label: "Generative Engine Optimization (GEO)", href: "/services/geo", featured: true },
     { label: "Website Design", href: "/services/website-design" },
     { label: "Social Media", href: "/services/social-media" },
@@ -26,9 +27,19 @@ const Navbar = () => {
     { label: "Patient Engagement", href: "/services/patient-engagement" },
   ];
 
+  const industries = [
+    { label: "Real Estate", href: "/industries#real-estate" },
+    { label: "Education & EdTech", href: "/industries#education" },
+    { label: "Hospitality & Travel", href: "/industries#hospitality" },
+    { label: "Restaurants & Food", href: "/industries#restaurants" },
+    { label: "E-commerce & Retail", href: "/industries#ecommerce" },
+    { label: "Fitness & Wellness", href: "/industries#fitness" },
+    { label: "Professional Services", href: "/industries#professional-services" },
+    { label: "Startups & SaaS", href: "/industries#startups" },
+  ];
+
   const navLinks = [
     { label: "About", href: "/about" },
-    { label: "Testimonials", href: "/testimonials" },
     { label: "Case Studies", href: "/case-studies" },
     { label: "Blog", href: "/blog" },
     { label: "Careers", href: "/careers" },
@@ -73,6 +84,32 @@ const Navbar = () => {
             </div>
           </div>
 
+          {/* Industries Dropdown */}
+          <div className="relative group">
+            <Link to="/industries" className="flex items-center gap-1 text-muted-foreground hover:text-foreground transition-colors font-medium">
+              Industries <ChevronDown className="w-4 h-4" />
+            </Link>
+            <div className="absolute top-full left-0 pt-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all">
+              <div className="bg-background border border-border rounded-lg shadow-lg py-2 min-w-[240px]">
+                {industries.map((industry) => (
+                  <Link
+                    key={industry.label}
+                    to={industry.href}
+                    className="block px-4 py-2 text-muted-foreground hover:text-foreground hover:bg-muted transition-colors"
+                  >
+                    {industry.label}
+                  </Link>
+                ))}
+                <Link
+                  to="/industries"
+                  className="block px-4 py-2 text-primary font-semibold hover:bg-primary/10 transition-colors border-t border-border mt-2"
+                >
+                  View All Industries →
+                </Link>
+              </div>
+            </div>
+          </div>
+
           {/* Specialties Dropdown */}
           <div className="relative group">
             <Link to="/specialties" className="flex items-center gap-1 text-muted-foreground hover:text-foreground transition-colors font-medium">
@@ -93,7 +130,7 @@ const Navbar = () => {
                   to="/specialties"
                   className="block px-4 py-2 text-primary font-semibold hover:bg-primary/10 transition-colors border-t border-border mt-2"
                 >
-                  View All 33 Specialties →
+                  View All Specialties →
                 </Link>
               </div>
             </div>
@@ -119,7 +156,7 @@ const Navbar = () => {
                   to="/cities"
                   className="block px-4 py-2 text-primary font-semibold hover:bg-primary/10 transition-colors border-t border-border mt-2"
                 >
-                  View All 200 Cities →
+                  View All Cities →
                 </Link>
               </div>
             </div>
@@ -171,6 +208,31 @@ const Navbar = () => {
               </div>
             )}
             
+            <button onClick={() => setIndustriesOpen(!industriesOpen)} className="flex items-center justify-between text-muted-foreground hover:text-foreground transition-colors font-medium py-2">
+              Industries <ChevronDown className={`w-4 h-4 transition-transform ${industriesOpen ? 'rotate-180' : ''}`} />
+            </button>
+            {industriesOpen && (
+              <div className="pl-4 flex flex-col gap-2">
+                {industries.map((industry) => (
+                  <Link
+                    key={industry.label}
+                    to={industry.href}
+                    className="transition-colors py-1 text-muted-foreground hover:text-foreground"
+                    onClick={() => setIsOpen(false)}
+                  >
+                    {industry.label}
+                  </Link>
+                ))}
+                <Link
+                  to="/industries"
+                  className="transition-colors py-1 text-primary font-semibold"
+                  onClick={() => setIsOpen(false)}
+                >
+                  View All Industries →
+                </Link>
+              </div>
+            )}
+
             <button onClick={() => setSpecialtiesOpen(!specialtiesOpen)} className="flex items-center justify-between text-muted-foreground hover:text-foreground transition-colors font-medium py-2">
               Specialties <ChevronDown className={`w-4 h-4 transition-transform ${specialtiesOpen ? 'rotate-180' : ''}`} />
             </button>
@@ -191,7 +253,7 @@ const Navbar = () => {
                   className="transition-colors py-1 text-primary font-semibold"
                   onClick={() => setIsOpen(false)}
                 >
-                  View All 33 Specialties →
+                  View All Specialties →
                 </Link>
               </div>
             )}
@@ -216,11 +278,11 @@ const Navbar = () => {
                   className="transition-colors py-1 text-primary font-semibold"
                   onClick={() => setIsOpen(false)}
                 >
-                  View All 200 Cities →
+                  View All Cities →
                 </Link>
               </div>
             )}
-            
+
             {navLinks.map((link) => (
               <Link key={link.label} to={link.href} className="text-muted-foreground hover:text-foreground transition-colors font-medium py-2" onClick={() => setIsOpen(false)}>
                 {link.label}
