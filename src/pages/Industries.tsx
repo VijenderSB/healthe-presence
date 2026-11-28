@@ -33,7 +33,7 @@ export const industries = [
     icon: Building2,
     title: "Real Estate",
     description:
-      "Digital presence for developers, brokers and property firms—project microsites, local SEO, lead-ready landing pages and social content that showcases listings clearly.",
+      "Sell properties faster. High-converting project microsites, dominant local search presence and scroll-stopping listing content that turns browsers into buyers.",
     color: "bg-primary/10 text-primary",
   },
   {
@@ -41,7 +41,7 @@ export const industries = [
     icon: GraduationCap,
     title: "Education & EdTech",
     description:
-      "Websites, SEO and social media for schools, colleges, coaching institutes and EdTech platforms—admissions pages, course content and parent/student communication.",
+      "Fill every seat. Admissions-ready websites, top Google rankings for your courses and social content that wins the trust of students and parents alike.",
     color: "bg-accent/10 text-accent-foreground",
   },
   {
@@ -49,7 +49,7 @@ export const industries = [
     icon: Plane,
     title: "Hospitality & Travel",
     description:
-      "Booking-friendly websites, SEO and social media for hotels, resorts, tour operators and travel brands—destination content, galleries and direct-booking journeys.",
+      "Drive direct bookings and cut OTA commissions. Stunning websites, destination SEO and social media that makes travellers want to stay with you.",
     color: "bg-secondary text-secondary-foreground",
   },
   {
@@ -57,7 +57,7 @@ export const industries = [
     icon: UtensilsCrossed,
     title: "Restaurants & Food",
     description:
-      "Menus, ordering links, Google Business profiles and social content for restaurants, cafés and cloud kitchens—built to help diners find and choose you.",
+      "Pack your tables. Mouth-watering social content, flawless Google Business profiles and ordering links that turn hungry scrollers into loyal regulars.",
     color: "bg-destructive/10 text-destructive",
   },
   {
@@ -65,7 +65,7 @@ export const industries = [
     icon: ShoppingBag,
     title: "E-commerce & Retail",
     description:
-      "Store design, product SEO, performance creatives and social commerce for online and offline retail—clear product storytelling and a smooth path to purchase.",
+      "Sell more, everywhere. Conversion-optimised stores, product SEO that ranks and high-performing creatives that turn clicks into checkouts.",
     color: "bg-primary/10 text-primary",
   },
   {
@@ -73,7 +73,7 @@ export const industries = [
     icon: Dumbbell,
     title: "Fitness & Wellness",
     description:
-      "Websites, class schedules, SEO and social media for gyms, studios, trainers and wellness brands—membership pages and content that explains your programmes.",
+      "Grow your membership. Bold branding, class-booking websites and social content that keeps your community motivated and your pipeline full.",
     color: "bg-accent/10 text-accent-foreground",
   },
   {
@@ -81,7 +81,7 @@ export const industries = [
     icon: Scale,
     title: "Professional Services",
     description:
-      "Credible digital presence for legal, financial, consulting and B2B firms—authority-building websites, SEO and content that communicates expertise accurately.",
+      "Win high-value clients. Authority-building websites, SEO and thought-leadership content that positions your firm as the obvious choice.",
     color: "bg-secondary text-secondary-foreground",
   },
   {
@@ -89,18 +89,18 @@ export const industries = [
     icon: Rocket,
     title: "Startups & SaaS",
     description:
-      "Launch-ready websites, product SEO, content and social for startups and SaaS teams—clear positioning, feature storytelling and demand-generation foundations.",
+      "Launch loud and scale fast. Investor-ready websites, product SEO and demand-gen content that gets your startup the attention it deserves.",
     color: "bg-primary/10 text-primary",
   },
 ];
 
 const capabilities = [
-  { icon: Globe, title: "Website Design", desc: "Fast, mobile-responsive, SEO-ready websites." },
-  { icon: Search, title: "SEO & Google", desc: "Local and technical SEO to improve visibility." },
-  { icon: Users, title: "Social Media", desc: "Content and community management across platforms." },
-  { icon: Palette, title: "Branding & Creatives", desc: "Logos, brand systems and marketing collateral." },
-  { icon: Video, title: "Video Production", desc: "Explainers, promos and short-form social video." },
-  { icon: Megaphone, title: "Performance Marketing", desc: "Measurable paid campaigns with transparent reporting." },
+  { icon: Globe, title: "Website Design", desc: "Beautiful, lightning-fast websites engineered to convert." },
+  { icon: Search, title: "SEO & Google", desc: "Rank at the top and own your market on search." },
+  { icon: Users, title: "Social Media", desc: "Scroll-stopping content and communities that grow." },
+  { icon: Palette, title: "Branding & Creatives", desc: "Unforgettable brands that stand out everywhere." },
+  { icon: Video, title: "Video Production", desc: "Scroll-stopping video that gets watched and shared." },
+  { icon: Megaphone, title: "Performance Marketing", desc: "High-ROI paid campaigns that drive real growth." },
 ];
 
 const Industries = () => {
@@ -120,10 +120,10 @@ const Industries = () => {
   return (
     <main className="min-h-screen">
       <Head>
-        <title>Industries We Serve | Digital Marketing for Business Across Sectors | Transess</title>
+        <title>Industries We Serve | Digital Marketing That Grows Your Business | Transess</title>
         <meta
           name="description"
-          content="Beyond healthcare, Transess builds digital presence for real estate, education, hospitality, restaurants, e-commerce, fitness, professional services and startups—website design, SEO, social media, branding and video."
+          content="Transess builds standout digital presence for real estate, education, hospitality, restaurants, e-commerce, fitness, professional services and startups—websites, SEO, social media, branding and video that win attention and customers."
         />
         <meta
           name="keywords"
@@ -144,8 +144,8 @@ const Industries = () => {
 
       <PageHero
         badge="Industries"
-        title="Digital Presence for Businesses Across Sectors"
-        description="Beyond our healthcare specialization, our team helps businesses in many sectors build a strong, credible digital presence—websites, SEO, social media, branding and video."
+        title="Digital Presence That Makes Your Brand Impossible to Ignore"
+        description="From real estate to restaurants, we build standout websites, rank you at the top of Google and turn social media into a growth engine—so your business wins attention, trust and customers."
         backgroundImage={heroServices}
         primaryCta={{ text: "Get Free Consultation", link: "/contact" }}
         secondaryCta={{ text: "View Our Work", link: "/case-studies" }}
@@ -156,9 +156,9 @@ const Industries = () => {
         <div className="container mx-auto px-4">
           <div className="max-w-3xl mx-auto text-center">
             <p className="text-lg text-muted-foreground">
-              Healthcare remains our core specialization. For sectors beyond medicine, the same
-              digital marketing team brings its craft in web, search, social and content to help
-              your business grow online.
+              Healthcare is our specialty—but our growth playbook works everywhere. The same team
+              that builds trusted medical brands brings that firepower to businesses across every
+              sector, turning your digital presence into real growth.
             </p>
           </div>
         </div>
@@ -190,10 +190,10 @@ const Industries = () => {
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
             <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
-              What We Do for Every Sector
+              Everything You Need to Win Online
             </h2>
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-              A complete digital toolkit, tailored to your industry and audience.
+              One powerhouse team, a complete digital toolkit—tailored to your industry and built to grow your business.
             </p>
           </div>
 
@@ -217,10 +217,10 @@ const Industries = () => {
       <section className="py-20 bg-primary">
         <div className="container mx-auto px-4 text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-primary-foreground mb-4">
-            Ready to Build Your Digital Presence?
+            Let's Make Your Brand the One Everyone Remembers
           </h2>
           <p className="text-xl text-primary-foreground/80 mb-8 max-w-2xl mx-auto">
-            Tell us about your business and we'll recommend the right approach for your sector.
+            Tell us about your business and we'll build a digital presence that gets you noticed, trusted and chosen.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button variant="secondary" size="xl" asChild>
