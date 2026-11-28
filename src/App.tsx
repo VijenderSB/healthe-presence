@@ -8,6 +8,7 @@ import FloatingButtons from "./components/FloatingButtons";
 import Index from "./pages/Index";
 import NotFound from "./pages/NotFound";
 import Services from "./pages/Services";
+import Industries from "./pages/Industries";
 import InfluencerMarketing from "./pages/services/InfluencerMarketing";
 import WebsiteDesign from "./pages/services/WebsiteDesign";
 import SocialMedia from "./pages/services/SocialMedia";
@@ -59,6 +60,7 @@ export const routes: RouteRecord[] = [
       { path: "services/geo", element: <GEO /> },
       { path: "services/branding", element: <Branding /> },
       { path: "services/patient-engagement", element: <PatientEngagement /> },
+      { path: "industries", element: <Industries /> },
       { path: "about", element: <AboutUs /> },
       { path: "contact", element: <Contact /> },
       { path: "case-studies", element: <CaseStudies /> },
