@@ -5,10 +5,12 @@ import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import FloatingButtons from "./components/FloatingButtons";
+import AnnouncementBar from "./components/landing/AnnouncementBar";
 import Index from "./pages/Index";
 import NotFound from "./pages/NotFound";
 import Services from "./pages/Services";
 import Industries from "./pages/Industries";
+import BlackFriday from "./pages/BlackFriday";
 import InfluencerMarketing from "./pages/services/InfluencerMarketing";
 import WebsiteDesign from "./pages/services/WebsiteDesign";
 import SocialMedia from "./pages/services/SocialMedia";
@@ -38,6 +40,7 @@ const Layout = () => (
     <TooltipProvider>
       <Toaster />
       <Sonner />
+      <AnnouncementBar />
       <FloatingButtons />
       <Outlet />
     </TooltipProvider>
@@ -61,6 +64,7 @@ export const routes: RouteRecord[] = [
       { path: "services/branding", element: <Branding /> },
       { path: "services/patient-engagement", element: <PatientEngagement /> },
       { path: "industries", element: <Industries /> },
+      { path: "black-friday-offer", element: <BlackFriday /> },
       { path: "about", element: <AboutUs /> },
       { path: "contact", element: <Contact /> },
       { path: "case-studies", element: <CaseStudies /> },

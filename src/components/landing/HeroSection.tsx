@@ -3,9 +3,11 @@ import { Button } from "@/components/ui/button";
 import { ArrowRight, Play, CheckCircle } from "lucide-react";
 import heroBg from "@/assets/hero-doctor.jpg";
 import ConsultationDialog from "./ConsultationDialog";
+import { useShowBanner } from "@/lib/offer";
 
 const HeroSection = () => {
   const [dialogOpen, setDialogOpen] = useState(false);
+  const showBanner = useShowBanner();
   
   const highlights = [
     "Website & Social Media",
@@ -14,7 +16,7 @@ const HeroSection = () => {
   ];
 
   return (
-    <section className="relative min-h-[70vh] pt-20 md:pt-24 overflow-hidden">
+    <section className={`relative min-h-[70vh] ${showBanner ? "pt-28 md:pt-32" : "pt-20 md:pt-24"} overflow-hidden`}>
       {/* Background Image */}
       <div className="absolute inset-0">
         <img 

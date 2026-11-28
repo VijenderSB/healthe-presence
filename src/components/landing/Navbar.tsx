@@ -5,6 +5,7 @@ import { Link } from "react-router-dom";
 import transessLogo from "@/assets/transess-header-logo.png";
 import { specialties } from "@/data/specialties";
 import { cities } from "@/data/cities";
+import { useShowBanner, OFFER_PATH } from "@/lib/offer";
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -14,6 +15,10 @@ const Navbar = () => {
   const [citiesOpen, setCitiesOpen] = useState(false);
 
   const topCities = cities.filter(c => c.tier === 1).slice(0, 8);
+  const showBanner = useShowBanner();
+  // Show the Black Friday nav link only where the banner shows (homepage +
+  // Industries), keeping the medical pages NMC-clean.
+  const showOfferLink = showBanner;
 
   const services = [
     { label: "Personal Branding & Health Education", href: "/services/influencer-marketing", featured: true },
@@ -47,7 +52,7 @@ const Navbar = () => {
   ];
 
   return (
-    <nav className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-lg border-b border-border/50">
+    <nav className={`fixed ${showBanner ? "top-10" : "top-0"} left-0 right-0 z-50 bg-background/80 backdrop-blur-lg border-b border-border/50 transition-[top]`}>
       <div className="container flex items-center justify-between h-16 md:h-20">
         <Link to="/" className="flex items-center shrink-0">
           <img
@@ -167,6 +172,15 @@ const Navbar = () => {
               {link.label}
             </Link>
           ))}
+
+          {showOfferLink && (
+            <Link
+              to={OFFER_PATH}
+              className="inline-flex items-center gap-1 rounded-full bg-primary/10 text-primary font-semibold px-3 py-1.5 hover:bg-primary/20 transition-colors"
+            >
+              🔥 Black Friday
+            </Link>
+          )}
         </div>
 
         <div className="hidden lg:block">
@@ -288,6 +302,15 @@ const Navbar = () => {
                 {link.label}
               </Link>
             ))}
+            {showOfferLink && (
+              <Link
+                to={OFFER_PATH}
+                className="inline-flex items-center gap-1 text-primary font-semibold py-2"
+                onClick={() => setIsOpen(false)}
+              >
+                🔥 Black Friday Offer
+              </Link>
+            )}
             <Button variant="cta" className="mt-2" asChild>
               <Link to="/contact" onClick={() => setIsOpen(false)}>Book Free Demo</Link>
             </Button>
