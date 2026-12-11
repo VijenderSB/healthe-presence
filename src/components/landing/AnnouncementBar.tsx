@@ -3,7 +3,7 @@ import { ArrowRight } from "lucide-react";
 import { useShowBanner, useCountdown, OFFER_PATH } from "@/lib/offer";
 
 /**
- * Site-wide Black Friday announcement bar.
+ * Site-wide Year End Mega Offer announcement bar.
  * Self-scoping: renders only on the homepage + Industries pages, and only
  * while the offer is active. Fixed at the very top (above the navbar); the
  * Navbar and homepage HeroSection read the same hook and shift down to match.
@@ -20,10 +20,10 @@ const AnnouncementBar = () => {
         to={OFFER_PATH}
         className="group flex h-full items-center justify-center gap-2 px-4 text-xs sm:text-sm font-medium"
       >
-        <span aria-hidden="true">🔥</span>
-        <span className="font-semibold">Black Friday:</span>
-        <span className="hidden sm:inline">Get a professional business website — free.</span>
-        <span className="sm:hidden">Free business website.</span>
+        <span aria-hidden="true">🎉</span>
+        <span className="font-semibold">Year End Mega Offer:</span>
+        <span className="hidden sm:inline">Free website development for your MSME / SME.</span>
+        <span className="sm:hidden">Free MSME / SME website.</span>
         <span className="hidden md:inline text-background/70">
           Ends in {days}d {hours}h {minutes}m
         </span>

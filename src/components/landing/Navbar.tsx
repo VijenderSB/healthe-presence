@@ -16,7 +16,7 @@ const Navbar = () => {
 
   const topCities = cities.filter(c => c.tier === 1).slice(0, 8);
   const showBanner = useShowBanner();
-  // Show the Black Friday nav link only where the banner shows (homepage +
+  // Show the Year End Offer nav link only where the banner shows (homepage +
   // Industries), keeping the medical pages NMC-clean.
   const showOfferLink = showBanner;
 
@@ -178,7 +178,7 @@ const Navbar = () => {
               to={OFFER_PATH}
               className="inline-flex items-center gap-1 rounded-full bg-primary/10 text-primary font-semibold px-3 py-1.5 hover:bg-primary/20 transition-colors"
             >
-              🔥 Black Friday
+              🎉 Year End Offer
             </Link>
           )}
         </div>
@@ -308,7 +308,7 @@ const Navbar = () => {
                 className="inline-flex items-center gap-1 text-primary font-semibold py-2"
                 onClick={() => setIsOpen(false)}
               >
-                🔥 Black Friday Offer
+                🎉 Year End Mega Offer
               </Link>
             )}
             <Button variant="cta" className="mt-2" asChild>

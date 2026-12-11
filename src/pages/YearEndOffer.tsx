@@ -32,7 +32,7 @@ import { SITE_CONFIG } from "@/lib/constants";
 import { useCountdown, OFFER_VALUE, OFFER_SEATS } from "@/lib/offer";
 
 const WHATSAPP = `https://wa.me/918447314061?text=${encodeURIComponent(
-  "Hi, I'd like to claim the Black Friday free website offer for my business.",
+  "Hi, I'd like to claim the Year End Mega Offer free website for my business.",
 )}`;
 
 const SECTORS = [
@@ -99,7 +99,7 @@ const upgrades = [
 const faqs = [
   {
     q: "Is the website really free? What's the catch?",
-    a: "Yes—the website is genuinely free during the Black Friday offer. No catch. It's our introduction: once you see how we work, many businesses choose us for the things that grow them further (SEO, ads, branding). If you never buy anything else, you still keep a professional website.",
+    a: "Yes—the website is genuinely free during the Year End Mega Offer. No catch. It's our introduction: once you see how we work, many businesses choose us for the things that grow them further (SEO, ads, branding). If you never buy anything else, you still keep a professional website.",
   },
   {
     q: "I already have a website. Can I still enrol?",
@@ -111,7 +111,7 @@ const faqs = [
   },
   {
     q: "Which businesses is this offer for?",
-    a: "This Black Friday offer is for non-medical businesses—real estate, education, hospitality, restaurants, e-commerce, fitness, professional services, startups and more.",
+    a: "This Year End Mega Offer is for MSME & SME businesses—real estate, education, hospitality, restaurants, e-commerce, fitness, professional services, startups and more.",
   },
   {
     q: "How long does it take to go live?",
@@ -146,7 +146,7 @@ const CountdownBoxes = () => {
   );
 };
 
-const BlackFriday = () => {
+const YearEndOffer = () => {
   const { toast } = useToast();
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [form, setForm] = useState({
@@ -182,7 +182,7 @@ const BlackFriday = () => {
         clinic: form.business,
         service: form.sector,
         message: form.message,
-        source: "Black Friday Offer",
+        source: "Year End Mega Offer",
         botcheck: form.botcheck,
       });
       toast({
@@ -191,7 +191,7 @@ const BlackFriday = () => {
       });
       setForm({ name: "", business: "", email: "", phone: "", sector: "", message: "", botcheck: "" });
     } catch (error) {
-      console.error("Black Friday lead failed:", error);
+      console.error("Year End Offer lead failed:", error);
       toast({
         title: "Something went wrong",
         description:
@@ -206,20 +206,20 @@ const BlackFriday = () => {
   return (
     <main className="min-h-screen">
       <Head>
-        <title>Black Friday Offer: Free Business Website | Live in 7 Days | Transess</title>
+        <title>Year End Mega Offer: Free Website Development for MSME &amp; SME | Transess</title>
         <meta
           name="description"
-          content={`Black Friday offer for businesses: get a professional website (worth ${OFFER_VALUE}) designed and built completely free, live in 7 days. Real estate, education, hospitality, retail, fitness, startups and more. Offer ends 6 December 2026.`}
+          content={`Year End Mega Offer for MSMEs & SMEs: get a professional business website (worth ${OFFER_VALUE}) designed and built completely free, live in 7 days. Real estate, education, hospitality, retail, fitness, startups and more. Offer ends 31 December 2026.`}
         />
-        <meta name="keywords" content="black friday website offer, free business website, free website design India, small business website, ecommerce website offer, startup website" />
-        <link rel="canonical" href={`${SITE_CONFIG.BASE_URL}/black-friday-offer`} />
-        <meta property="og:title" content="Black Friday: Free Business Website | Transess" />
-        <meta property="og:description" content="A professional business website, designed and built free. Live in 7 days. Offer ends 6 December 2026." />
-        <meta property="og:url" content={`${SITE_CONFIG.BASE_URL}/black-friday-offer`} />
+        <meta name="keywords" content="year end offer website, free website development, MSME website, SME website design, free business website India, small business website, ecommerce website offer, startup website" />
+        <link rel="canonical" href={`${SITE_CONFIG.BASE_URL}/year-end-offer`} />
+        <meta property="og:title" content="Year End Mega Offer: Free Website for MSME & SME | Transess" />
+        <meta property="og:description" content="Free website development for MSMEs & SMEs. Designed, built and live in 7 days. Offer ends 31 December 2026." />
+        <meta property="og:url" content={`${SITE_CONFIG.BASE_URL}/year-end-offer`} />
         <meta property="og:type" content="website" />
         <meta property="og:image" content={`${SITE_CONFIG.BASE_URL}/og-image.png`} />
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Black Friday: Free Business Website | Transess" />
+        <meta name="twitter:title" content="Year End Mega Offer: Free Website for MSME & SME | Transess" />
       </Head>
       <Navbar />
 
@@ -228,16 +228,16 @@ const BlackFriday = () => {
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-3xl mx-auto text-center">
             <span className="inline-flex items-center gap-2 px-4 py-2 bg-primary text-primary-foreground rounded-full text-sm font-semibold mb-6">
-              <Sparkles className="w-4 h-4" /> Black Friday Offer — Free Website
+              <Sparkles className="w-4 h-4" /> Year End — Mega Offer — Free Website
             </span>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-5">
-              Get a Professional Website for Your Business.
+              Free Website Development for Your Business
               <span className="block text-primary mt-2">100% Free. Live in 7 Days.</span>
             </h1>
             <p className="text-lg md:text-xl text-background/80 mb-8">
-              Black Friday offer for businesses: we design and build your website completely
-              free—worth {OFFER_VALUE}. Whether you have an old website or none at all. Pay only
-              if you want optional upgrades.
+              Year End Mega Offer for MSMEs &amp; SMEs: we design and build your business website
+              completely free—worth {OFFER_VALUE}. Whether you have an old website or none at all.
+              Pay only if you want optional upgrades.
             </p>
 
             <div className="grid sm:grid-cols-2 gap-3 max-w-2xl mx-auto mb-8 text-left">
@@ -257,7 +257,7 @@ const BlackFriday = () => {
             <div className="mb-4">
               <CountdownBoxes />
             </div>
-            <p className="text-sm text-background/70 mb-8">Offer ends 6 December 2026</p>
+            <p className="text-sm text-background/70 mb-8">Offer ends 31 December 2026</p>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button variant="cta" size="xl" asChild>
@@ -278,7 +278,7 @@ const BlackFriday = () => {
             </div>
             <p className="mt-6 text-sm text-primary font-medium">
               <Clock className="inline w-4 h-4 mr-1" />
-              Black Friday enrolment closes 6 December — {OFFER_SEATS} only.
+              Year-end enrolment closes 31 December — {OFFER_SEATS} only.
             </p>
           </div>
         </div>
@@ -504,7 +504,7 @@ const BlackFriday = () => {
       <section className="py-20 bg-gradient-to-b from-foreground/90 to-foreground text-background">
         <div className="container mx-auto px-4 text-center">
           <span className="inline-block px-4 py-2 bg-primary text-primary-foreground rounded-full text-sm font-semibold mb-6">
-            Black Friday Offer — Closing Soon
+            Year End Mega Offer — Closing Soon
           </span>
           <h2 className="text-3xl md:text-4xl font-bold mb-4 max-w-2xl mx-auto">
             Your Customers Are Searching Right Now. Make Sure They Find You.
@@ -512,7 +512,7 @@ const BlackFriday = () => {
           <div className="my-8">
             <CountdownBoxes />
           </div>
-          <p className="text-sm text-background/70 mb-8">Offer ends 6 December 2026</p>
+          <p className="text-sm text-background/70 mb-8">Offer ends 31 December 2026</p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button variant="cta" size="xl" asChild>
               <a href="#enrol">
@@ -531,7 +531,7 @@ const BlackFriday = () => {
             </Button>
           </div>
           <p className="mt-6 text-sm text-background/70">
-            {OFFER_SEATS} · Offer ends 6 December 2026 · No payment details required
+            {OFFER_SEATS} · Offer ends 31 December 2026 · No payment details required
           </p>
           <p className="mt-4 text-sm">
             <Link to="/industries" className="text-primary hover:underline">
@@ -546,4 +546,4 @@ const BlackFriday = () => {
   );
 };
 
-export default BlackFriday;
+export default YearEndOffer;

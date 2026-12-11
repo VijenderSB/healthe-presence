@@ -10,7 +10,7 @@ import Index from "./pages/Index";
 import NotFound from "./pages/NotFound";
 import Services from "./pages/Services";
 import Industries from "./pages/Industries";
-import BlackFriday from "./pages/BlackFriday";
+import YearEndOffer from "./pages/YearEndOffer";
 import InfluencerMarketing from "./pages/services/InfluencerMarketing";
 import WebsiteDesign from "./pages/services/WebsiteDesign";
 import SocialMedia from "./pages/services/SocialMedia";
@@ -64,7 +64,7 @@ export const routes: RouteRecord[] = [
       { path: "services/branding", element: <Branding /> },
       { path: "services/patient-engagement", element: <PatientEngagement /> },
       { path: "industries", element: <Industries /> },
-      { path: "black-friday-offer", element: <BlackFriday /> },
+      { path: "year-end-offer", element: <YearEndOffer /> },
       { path: "about", element: <AboutUs /> },
       { path: "contact", element: <Contact /> },
       { path: "case-studies", element: <CaseStudies /> },

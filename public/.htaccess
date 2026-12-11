@@ -57,6 +57,9 @@ ErrorDocument 404 /404.html
   # Removed page (NMC compliance): /testimonials -> /case-studies (301)
   RewriteRule ^testimonials/?$ /case-studies [L,R=301]
 
+  # Renamed campaign: /black-friday-offer -> /year-end-offer (301)
+  RewriteRule ^black-friday-offer/?$ /year-end-offer [L,R=301]
+
   # Real files (assets, favicon, robots.txt, sitemap.xml, og-image) — serve as-is
   RewriteCond %{REQUEST_FILENAME} -f
   RewriteRule ^ - [L]

@@ -1,12 +1,12 @@
-// Black Friday offer configuration + helpers.
-// The offer targets NON-MEDICAL Industries businesses only, so (unlike the
+// Year End — Mega Offer configuration + helpers.
+// The offer targets NON-MEDICAL MSME / SME businesses only, so (unlike the
 // medical pages) NMC advertising restrictions do not apply here.
 import { useEffect, useState } from "react";
 import { useLocation } from "react-router-dom";
 
-// End of day IST on 6 December 2026.
-export const OFFER_DEADLINE = new Date("2026-12-06T23:59:59+05:30");
-export const OFFER_PATH = "/black-friday-offer";
+// End of day IST on 31 December 2026.
+export const OFFER_DEADLINE = new Date("2026-12-31T23:59:59+05:30");
+export const OFFER_PATH = "/year-end-offer";
 export const OFFER_VALUE = "$500";
 export const OFFER_SEATS = "first 50 businesses";
 
