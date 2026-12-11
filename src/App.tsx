@@ -6,6 +6,7 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import FloatingButtons from "./components/FloatingButtons";
 import AnnouncementBar from "./components/landing/AnnouncementBar";
+import OfferPopup from "./components/landing/OfferPopup";
 import Index from "./pages/Index";
 import NotFound from "./pages/NotFound";
 import Services from "./pages/Services";
@@ -42,6 +43,7 @@ const Layout = () => (
       <Sonner />
       <AnnouncementBar />
       <FloatingButtons />
+      <OfferPopup />
       <Outlet />
     </TooltipProvider>
   </QueryClientProvider>
