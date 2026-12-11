@@ -118,7 +118,7 @@ const Navbar = () => {
           {/* Specialties Dropdown */}
           <div className="relative group">
             <Link to="/specialties" className="flex items-center gap-1 text-muted-foreground hover:text-foreground transition-colors font-medium">
-              Specialties <ChevronDown className="w-4 h-4" />
+              Medical <ChevronDown className="w-4 h-4" />
             </Link>
             <div className="absolute top-full left-0 pt-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all">
               <div className="bg-background border border-border rounded-lg shadow-lg py-2 min-w-[280px] max-h-[400px] overflow-y-auto">
@@ -248,7 +248,7 @@ const Navbar = () => {
             )}
 
             <button onClick={() => setSpecialtiesOpen(!specialtiesOpen)} className="flex items-center justify-between text-muted-foreground hover:text-foreground transition-colors font-medium py-2">
-              Specialties <ChevronDown className={`w-4 h-4 transition-transform ${specialtiesOpen ? 'rotate-180' : ''}`} />
+              Medical <ChevronDown className={`w-4 h-4 transition-transform ${specialtiesOpen ? 'rotate-180' : ''}`} />
             </button>
             {specialtiesOpen && (
               <div className="pl-4 flex flex-col gap-2 max-h-[200px] overflow-y-auto">

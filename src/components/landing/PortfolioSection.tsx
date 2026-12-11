@@ -76,7 +76,8 @@ const PortfolioSection = () => {
                 <span className="w-2.5 h-2.5 rounded-full bg-yellow-400" />
                 <span className="w-2.5 h-2.5 rounded-full bg-green-400" />
                 <span className="ml-2 flex-1 truncate rounded-md bg-background/70 px-3 py-1 text-[11px] text-muted-foreground">
-                  www.{project.name.toLowerCase().replace(/[^a-z0-9]+/g, "")}.com
+                  {/* .example is a reserved TLD (RFC 6761) — never resolves to a real site */}
+                  {project.name.toLowerCase().replace(/[^a-z0-9]+/g, "")}.example
                 </span>
               </div>
 
