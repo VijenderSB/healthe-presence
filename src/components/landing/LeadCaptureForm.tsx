@@ -58,7 +58,7 @@ const LeadCaptureForm = () => {
 
   const benefits = [
     "Free 30-minute strategy consultation",
-    "Custom, NMC-compliant digital presence plan",
+    "Custom digital presence plan for your sector",
     "No commitment required",
     "Response within 24 hours",
   ];
@@ -73,11 +73,11 @@ const LeadCaptureForm = () => {
               Get Started Today
             </span>
             <h2 className="text-3xl md:text-4xl lg:text-5xl font-heading font-bold text-foreground mb-6">
-              Ready to Build an <span className="text-gradient">Ethical</span> Digital Presence?
+              Ready to Build Your <span className="text-gradient">Digital Presence</span>?
             </h2>
             <p className="text-lg text-muted-foreground mb-8">
-              Schedule a free consultation with our medical marketing team.
-              We'll review your current digital presence and outline an NMC-compliant plan.
+              Schedule a free consultation with our team. We'll review your current digital presence
+              and outline a plan to grow your business online.
             </p>
 
             <div className="space-y-4 mb-8">
@@ -94,13 +94,13 @@ const LeadCaptureForm = () => {
             {/* Trust Badges */}
             <div className="flex items-center gap-6 p-4 rounded-xl bg-card border border-border">
               <div className="text-center">
-                <div className="text-base font-heading font-bold text-primary">NMC-Compliant</div>
-                <div className="text-xs text-muted-foreground">Ethical Advertising</div>
+                <div className="text-base font-heading font-bold text-primary">Every Sector</div>
+                <div className="text-xs text-muted-foreground">Industries &amp; Healthcare</div>
               </div>
               <div className="w-px h-10 bg-border" />
               <div className="text-center">
-                <div className="text-base font-heading font-bold text-primary">Factual</div>
-                <div className="text-xs text-muted-foreground">No Testimonials or Ratings</div>
+                <div className="text-base font-heading font-bold text-primary">Your IP</div>
+                <div className="text-xs text-muted-foreground">Full Ownership</div>
               </div>
               <div className="w-px h-10 bg-border" />
               <div className="text-center">
@@ -175,7 +175,7 @@ const LeadCaptureForm = () => {
                 <Building2 className="absolute left-3 top-1/2 -translate-y-1/2 w-5 h-5 text-muted-foreground" />
                 <Input
                   name="clinic"
-                  placeholder="Clinic/Hospital Name"
+                  placeholder="Business Name"
                   value={formData.clinic}
                   onChange={handleChange}
                   className="pl-11 h-12"
@@ -185,7 +185,7 @@ const LeadCaptureForm = () => {
 
               <Textarea
                 name="message"
-                placeholder="Tell us about your practice and goals..."
+                placeholder="Tell us about your business and goals..."
                 value={formData.message}
                 onChange={handleChange}
                 className="min-h-[100px] resize-none"

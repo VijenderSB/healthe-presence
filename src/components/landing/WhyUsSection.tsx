@@ -1,36 +1,36 @@
-import { Award, Users, Video, Target, HeartHandshake, BarChart3 } from "lucide-react";
+import { Globe, Search, Video, Target, Stethoscope, BarChart3 } from "lucide-react";
 
 const WhyUsSection = () => {
   const differentiators = [
     {
-      icon: HeartHandshake,
-      title: "Medical Marketing Specialists",
-      description: "We exclusively serve healthcare. We understand medical ethics, data privacy (DPDP Act), and what patients really look for.",
+      icon: Target,
+      title: "Strategy-First",
+      description: "We start with your goals and audience, then build the website, content and campaigns to match—no cookie-cutter templates.",
+    },
+    {
+      icon: Globe,
+      title: "Websites That Convert",
+      description: "Fast, modern, mobile-first sites designed to turn visitors into enquiries and customers.",
+    },
+    {
+      icon: Search,
+      title: "Found on Google & AI",
+      description: "SEO and Generative Engine Optimization so customers find you on search engines and AI assistants alike.",
     },
     {
       icon: Video,
-      title: "Video Production Experts",
-      description: "In-house video team specialized in medical content. From doctor intros to clear procedure explainers.",
-    },
-    {
-      icon: Target,
-      title: "NMC-Compliant Approach",
-      description: "Every website, profile and campaign is built to be factual, verifiable and aligned with NMC ethical advertising guidelines.",
-    },
-    {
-      icon: Users,
-      title: "Dedicated Team",
-      description: "Your personal account manager, content creator, and strategist—all focused on your digital presence.",
+      title: "In-House Creative",
+      description: "Design, video and content produced in-house for a consistent, premium brand across every channel.",
     },
     {
       icon: BarChart3,
       title: "Transparent Reporting",
-      description: "Monthly reports showing exactly what we did, what worked, and what's next. No black-box marketing.",
+      description: "Clear monthly reports on what we did, what worked and what's next. No black-box marketing.",
     },
     {
-      icon: Award,
-      title: "Healthcare Focus",
-      description: "We work only with doctors, clinics and hospitals, so every strategy fits the realities of medical practice.",
+      icon: Stethoscope,
+      title: "Healthcare Specialists Too",
+      description: "A dedicated, NMC-compliant practice for doctors, clinics and hospitals, alongside our work across industries.",
     },
   ];
 
@@ -42,15 +42,17 @@ const WhyUsSection = () => {
             Why Choose Us
           </span>
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-heading font-bold text-foreground mb-6">
-            The <span className="text-gradient">Medical Marketing</span> Team That Does It Ethically
+            A Team That Builds{" "}
+            <span className="text-gradient">Digital Presence</span> That Performs
           </h2>
           <p className="text-lg text-muted-foreground">
-            We're not a generic agency. We're healthcare marketing specialists who understand your unique challenges and opportunities.
+            We combine creative design, search expertise and honest reporting to grow businesses
+            across every sector.
           </p>
         </div>
 
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {differentiators.map((item, index) => (
+          {differentiators.map((item) => (
             <div
               key={item.title}
               className="group p-6 rounded-2xl bg-card shadow-soft border border-border hover:shadow-card transition-all duration-300"
@@ -71,10 +73,10 @@ const WhyUsSection = () => {
         {/* Commitments Bar */}
         <div className="mt-16 grid grid-cols-2 md:grid-cols-4 gap-6 p-6 md:p-8 rounded-2xl bg-card shadow-card border border-border">
           {[
-            { value: "Factual", label: "Verifiable Content" },
-            { value: "No Testimonials", label: "No Patient Reviews or Ratings" },
-            { value: "Transparent", label: "Clear Reporting" },
-            { value: "NMC-Aligned", label: "Ethical Advertising" },
+            { value: "Senior Team", label: "On every project" },
+            { value: "Your Data & IP", label: "Full ownership, no lock-in" },
+            { value: "Transparent", label: "Clear monthly reporting" },
+            { value: "On-Time", label: "Deadlines we commit to" },
           ].map((stat, index) => (
             <div key={index} className="text-center">
               <div className="text-xl md:text-2xl font-heading font-bold text-primary mb-1">

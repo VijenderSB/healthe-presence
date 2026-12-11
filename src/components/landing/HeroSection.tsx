@@ -1,30 +1,31 @@
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
-import { ArrowRight, Play, CheckCircle } from "lucide-react";
-import heroBg from "@/assets/hero-doctor.jpg";
+import { ArrowRight, Globe, CheckCircle } from "lucide-react";
+import { Link } from "react-router-dom";
+import heroBg from "@/assets/hero-industries.jpg";
 import ConsultationDialog from "./ConsultationDialog";
 import { useShowBanner } from "@/lib/offer";
 
 const HeroSection = () => {
   const [dialogOpen, setDialogOpen] = useState(false);
   const showBanner = useShowBanner();
-  
+
   const highlights = [
-    "Website & Social Media",
-    "Video Production",
-    "Public Health Education",
+    "Websites & SEO",
+    "Social & Content",
+    "Branding & Video",
   ];
 
   return (
     <section className={`relative min-h-[70vh] ${showBanner ? "pt-28 md:pt-32" : "pt-20 md:pt-24"} overflow-hidden`}>
       {/* Background Image */}
       <div className="absolute inset-0">
-        <img 
-          src={heroBg} 
-          alt="Medical digital marketing agency India - doctor with digital presence tools" 
+        <img
+          src={heroBg}
+          alt="Digital marketing agency India - a business team building their online presence"
           className="w-full h-full object-cover"
         />
-        <div className="absolute inset-0 bg-background/60" />
+        <div className="absolute inset-0 bg-background/70" />
       </div>
 
       <div className="container relative z-10">
@@ -33,19 +34,19 @@ const HeroSection = () => {
           <div className="flex flex-col gap-6 md:gap-8 py-12 lg:py-0">
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 text-primary text-sm font-medium w-fit animate-fade-up">
               <span className="w-2 h-2 rounded-full bg-primary animate-pulse-soft" />
-              360° Medical Digital Marketing
+              Digital Presence for Every Industry
             </div>
 
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-heading font-bold text-foreground leading-tight animate-fade-up" style={{ animationDelay: "0.1s" }}>
-              Build a Trusted,{" "}
-              <span className="text-gradient">NMC-Compliant</span>{" "}
+              Grow Your Business With a{" "}
+              <span className="text-gradient">Standout</span>{" "}
               Digital <span className="text-secondary">Presence.</span>
             </h1>
 
             <p className="text-lg md:text-xl text-muted-foreground max-w-xl animate-fade-up" style={{ animationDelay: "0.2s" }}>
-              We help doctors, clinics & hospitals share accurate, factual information online —
-              a clear digital presence built on public health education and ethical,
-              NMC-compliant communication.
+              From real estate to restaurants, retail to startups—we build websites, SEO, social
+              media and content that help businesses across every sector get found, trusted and
+              chosen. Plus specialised, ethical marketing for healthcare.
             </p>
 
             <div className="flex flex-wrap gap-3 animate-fade-up" style={{ animationDelay: "0.3s" }}>
@@ -65,16 +66,18 @@ const HeroSection = () => {
                 Book Free Demo
                 <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
               </Button>
-              <Button variant="outline" size="xl" className="group">
-                <Play className="w-5 h-5" />
-                Watch How It Works
+              <Button variant="outline" size="xl" className="group" asChild>
+                <Link to="/industries">
+                  <Globe className="w-5 h-5" />
+                  Explore Industries
+                </Link>
               </Button>
             </div>
 
             <div className="flex items-center gap-3 pt-4 animate-fade-up" style={{ animationDelay: "0.5s" }}>
               <CheckCircle className="w-5 h-5 text-primary" />
               <div className="text-sm text-muted-foreground">
-                Working with doctors, clinics & hospitals across India
+                Helping businesses across every sector build their digital presence
               </div>
             </div>
           </div>
@@ -86,18 +89,18 @@ const HeroSection = () => {
               <div className="relative z-10 bg-card rounded-2xl shadow-elevated p-6 border border-border">
                 <div className="flex items-center gap-4 mb-6">
                   <div className="w-16 h-16 rounded-xl bg-gradient-primary flex items-center justify-center">
-                    <span className="text-3xl">🩺</span>
+                    <span className="text-3xl">🚀</span>
                   </div>
                   <div>
-                    <h3 className="font-heading font-semibold text-foreground">Your Practice, Online</h3>
-                    <p className="text-sm text-muted-foreground">Clear, factual & compliant</p>
+                    <h3 className="font-heading font-semibold text-foreground">Your Business, Online</h3>
+                    <p className="text-sm text-muted-foreground">Found. Trusted. Chosen.</p>
                   </div>
                 </div>
                 <div className="space-y-3">
                   {[
-                    "Accurate practice information",
-                    "Credentials & qualifications",
-                    "Public health education content",
+                    "A website that converts visitors",
+                    "Rank on Google & AI search",
+                    "Social content that grows your brand",
                   ].map((item) => (
                     <div key={item} className="flex items-center gap-2">
                       <CheckCircle className="w-4 h-4 text-primary flex-shrink-0" />
@@ -110,24 +113,24 @@ const HeroSection = () => {
               {/* Floating Elements */}
               <div className="absolute -top-6 -right-6 bg-card rounded-xl shadow-card p-4 border border-border animate-float">
                 <div className="flex items-center gap-2">
-                  <div className="w-8 h-8 rounded-full bg-green-100 flex items-center justify-center">
-                    <span className="text-green-600 text-lg">✅</span>
+                  <div className="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center">
+                    <span className="text-primary text-lg">🏢</span>
                   </div>
                   <div className="text-sm">
-                    <p className="font-semibold text-foreground">NMC</p>
-                    <p className="text-xs text-muted-foreground">Compliant</p>
+                    <p className="font-semibold text-foreground">Every</p>
+                    <p className="text-xs text-muted-foreground">Sector</p>
                   </div>
                 </div>
               </div>
 
               <div className="absolute -bottom-4 -left-6 bg-card rounded-xl shadow-card p-4 border border-border animate-float" style={{ animationDelay: "1s" }}>
                 <div className="flex items-center gap-2">
-                  <div className="w-8 h-8 rounded-full bg-blue-100 flex items-center justify-center">
-                    <span className="text-blue-600 text-lg">🎥</span>
+                  <div className="w-8 h-8 rounded-full bg-green-100 flex items-center justify-center">
+                    <span className="text-green-600 text-lg">✅</span>
                   </div>
                   <div className="text-sm">
-                    <p className="font-semibold text-foreground">Factual</p>
-                    <p className="text-xs text-muted-foreground">Health Content</p>
+                    <p className="font-semibold text-foreground">Healthcare</p>
+                    <p className="text-xs text-muted-foreground">Specialists too</p>
                   </div>
                 </div>
               </div>

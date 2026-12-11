@@ -49,13 +49,24 @@ function computeCountdown(target: number): Countdown {
   };
 }
 
-/** Live-ticking countdown to the given target (defaults to the offer deadline). */
+/**
+ * Live-ticking countdown to the given target (defaults to the offer deadline).
+ * Starts from a deterministic zero state so the server-rendered HTML and the
+ * client's first paint match (no hydration mismatch); the real values are
+ * computed on the client right after mount and then tick every second.
+ */
 export function useCountdown(target: Date = OFFER_DEADLINE): Countdown {
-  const [state, setState] = useState<Countdown>(() => computeCountdown(target.getTime()));
+  const [state, setState] = useState<Countdown>({
+    days: 0,
+    hours: 0,
+    minutes: 0,
+    seconds: 0,
+    expired: false,
+  });
 
   useEffect(() => {
     const t = target.getTime();
-    setState(computeCountdown(t)); // sync immediately on mount (hydration)
+    setState(computeCountdown(t)); // real values, client-only (after hydration)
     const id = setInterval(() => setState(computeCountdown(t)), 1000);
     return () => clearInterval(id);
   }, [target]);
