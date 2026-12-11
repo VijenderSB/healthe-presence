@@ -4,5 +4,5 @@ export const SITE_CONFIG = {
   SITE_NAME: "Transess",
   PHONE: "+91-8447314061",
   EMAIL: "info@transess.com",
-  TAGLINE: "Ethical, NMC-Compliant Medical Marketing for Doctors, Clinics & Hospitals",
+  TAGLINE: "Digital Marketing Agency for Every Industry — Websites, SEO, Social & Video",
 } as const;

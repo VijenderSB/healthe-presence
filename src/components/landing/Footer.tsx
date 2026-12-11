@@ -20,7 +20,7 @@ const Footer = () => {
               <img src={transessLogo} alt="Transess" className="h-16 w-auto max-w-[180px] object-contain" />
             </Link>
             <p className="text-secondary-foreground/70 mb-6 text-sm">
-              360° Medical Digital Marketing Solutions for doctors, clinics, and hospitals.
+              360° digital marketing solutions for businesses across every sector — plus specialised, ethical healthcare marketing.
             </p>
             <div className="space-y-2 text-sm text-secondary-foreground/70">
               <div className="flex items-center gap-2">

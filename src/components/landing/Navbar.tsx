@@ -57,7 +57,7 @@ const Navbar = () => {
         <Link to="/" className="flex items-center shrink-0">
           <img
             src={transessLogo}
-            alt="Transess - Medical Digital Marketing Agency"
+            alt="Transess - Global Digital Marketing Agency"
             className="h-24 md:h-28 w-auto max-w-[180px] md:max-w-[220px] object-contain"
           />
         </Link>
