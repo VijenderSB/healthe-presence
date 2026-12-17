@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import { Dialog, DialogContent, DialogTitle, DialogDescription } from "@/components/ui/dialog";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
-import { ArrowRight, CheckCircle, Gift, Clock } from "lucide-react";
+import { ArrowRight, CheckCircle, Gift, Clock, Server } from "lucide-react";
 import { useToast } from "@/hooks/use-toast";
 import { submitLead } from "@/lib/submitLead";
 import { useShowBanner, useCountdown, OFFER_PATH, OFFER_SEATS } from "@/lib/offer";
@@ -203,6 +203,15 @@ const OfferPopup = () => {
                   <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
                 </Button>
               </form>
+
+              <div className="mt-3 flex items-start gap-2 rounded-lg border border-amber-300 bg-amber-50 px-3 py-2.5">
+                <Server className="w-4 h-4 text-amber-600 flex-shrink-0 mt-0.5" />
+                <p className="text-xs text-amber-800 leading-snug">
+                  <span className="font-semibold">Please note:</span> Domain name &amp; server charges
+                  of <span className="font-semibold">$100 annually</span> are payable by you — actual
+                  costs, not included in the free website.
+                </p>
+              </div>
 
               <div className="mt-4 text-center">
                 <Link

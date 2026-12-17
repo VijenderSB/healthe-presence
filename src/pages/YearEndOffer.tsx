@@ -99,7 +99,7 @@ const upgrades = [
 const faqs = [
   {
     q: "Is the website really free? What's the catch?",
-    a: "Yes—the website is genuinely free during the Year End Mega Offer. No catch. It's our introduction: once you see how we work, many businesses choose us for the things that grow them further (SEO, ads, branding). If you never buy anything else, you still keep a professional website.",
+    a: "Yes—the design and development are genuinely free during the Year End Mega Offer. The only costs you bear are the actual third-party charges for your domain name and server (hosting), roughly $100 annually. It's our introduction: once you see how we work, many businesses choose us for the things that grow them further (SEO, ads, branding). If you never buy anything else, you still keep a professional website.",
   },
   {
     q: "I already have a website. Can I still enrol?",
@@ -280,6 +280,15 @@ const YearEndOffer = () => {
               <Clock className="inline w-4 h-4 mr-1" />
               Year-end enrolment closes 31 December — {OFFER_SEATS} only.
             </p>
+
+            <div className="mt-6 mx-auto max-w-xl flex items-start gap-3 rounded-lg border border-amber-400/50 bg-amber-400/10 px-4 py-3 text-left">
+              <Server className="w-5 h-5 text-amber-300 flex-shrink-0 mt-0.5" />
+              <p className="text-sm text-amber-100">
+                <span className="font-semibold">Please note:</span> Domain name &amp; server (hosting)
+                charges of <span className="font-semibold">$100 annually</span> are payable by you.
+                These are actual third-party costs and are not included in the free website.
+              </p>
+            </div>
           </div>
         </div>
       </section>
@@ -337,6 +346,15 @@ const YearEndOffer = () => {
                   rows={3}
                   className="w-full px-3 py-2 rounded-md border border-input bg-background text-sm text-foreground focus:outline-none focus:ring-2 focus:ring-ring resize-none"
                 />
+                <div className="flex items-start gap-3 rounded-lg border border-amber-300 bg-amber-50 px-4 py-3">
+                  <Server className="w-5 h-5 text-amber-600 flex-shrink-0 mt-0.5" />
+                  <p className="text-sm text-amber-800">
+                    <span className="font-semibold">Please note:</span> Domain name &amp; server
+                    (hosting) charges of <span className="font-semibold">$100 annually</span> are
+                    payable by you. These are actual third-party costs and are not included in the
+                    free website.
+                  </p>
+                </div>
                 <Button type="submit" variant="cta" size="lg" className="w-full" disabled={isSubmitting}>
                   {isSubmitting ? "Submitting…" : "Enrol for My FREE Website"}
                   <ArrowRight className="w-5 h-5" />
